@@ -1,0 +1,18 @@
+{
+  "session": {
+    "path": "/api/auth",
+    "body": {
+      "idToken": "{{ID_TOKEN}}"
+    }
+  },
+  "checks": [
+    {
+      "path": "/api/avatar-ids",
+      "auth": "cookie"
+    },
+    {
+      "path": "/api/video-ids",
+      "auth": "cookie"
+    }
+  ]
+}
